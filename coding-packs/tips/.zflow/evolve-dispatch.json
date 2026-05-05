@@ -1,0 +1,8 @@
+{
+  "phase": "TIP-005",
+  "status": "dispatched",
+  "notes": [
+    "Verifier caught acceptance nuance: oversized images should preview with warning, not be rejected.",
+    "For mobile UI TIPs, source/static tests are useful but separate verifier and visual check catch spec interpretation gaps."
+  ]
+}

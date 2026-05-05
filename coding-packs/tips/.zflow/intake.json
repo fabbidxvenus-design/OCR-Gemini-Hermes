@@ -1,0 +1,25 @@
+{
+  "phase": "INTAKE",
+  "plan_mode": true,
+  "plan_dir": "/mnt/d/scripts/ocr_gemini_hermes_generate/OCR-Gemini-Hermes-Generate/.coding-space/coding-packs/tips",
+  "phase_file": "TIP-008-verification-sample-image.md",
+  "score": 100,
+  "tier": "THOROUGH",
+  "focus_lock": true,
+  "started_at": "2026-05-05T13:44:31+07:00",
+  "signals": {
+    "hasRiskKeywords": 15,
+    "wordCountGt100": 5,
+    "filePathCountGt3": 10,
+    "estimatedSubtasks": 25,
+    "crossFileDependencies": 15,
+    "hasTestRequirements": 5,
+    "impactScope": 20,
+    "reversibility": 5
+  },
+  "notes": [
+    "Plan mode invoked directly on coding-packs/tips.",
+    "Task is verification-heavy with UI, exports, security checks, and evidence collection.",
+    "No .env.local or GEMINI_API_KEY detected at intake; live OCR may be BLOCKED."
+  ]
+}

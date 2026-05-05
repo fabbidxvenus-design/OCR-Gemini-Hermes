@@ -1,0 +1,12 @@
+{
+  "phase": "COMPLETE",
+  "tier": "THOROUGH",
+  "plan_mode": true,
+  "plan_dir": "/mnt/d/scripts/ocr_gemini_hermes_generate/OCR-Gemini-Hermes-Generate/.coding-space/coding-packs/tips",
+  "phase_file": "TIP-008-verification-sample-image.md",
+  "fixCount": 0,
+  "focus_lock": false,
+  "focus_lock_since": null,
+  "interrupt_queue": [],
+  "lastEvent": "[CORE] COMPLETE; TIP-008 final report and verification report written; live OCR remains blocked by missing GEMINI_API_KEY"
+}
